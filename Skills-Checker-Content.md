@@ -27,14 +27,6 @@ Below is an example VTT file for personal-scenario-01. There are 3 different cap
 
 ![image](https://user-images.githubusercontent.com/99421431/159960312-fb0939a5-24dc-4f9b-bea9-eba6d2282c86.png)
 
-### Resources
-
-* [Animation storyboard files](https://drive.google.com/uc?export=download&id=1yUL1VxCkqM6zgfdgSxKgNXXnnU-cBq8X) 
-* [Animation audio files](https://drive.google.com/uc?export=download&id=1LVRx8yqIxd76YHUZA5EfyDJmF1PTntPn)
-* [Animation subtitle files ](https://drive.google.com/uc?export=download&id=1YeCLMYTWu0lvFJgsPA8H44WbHAOocfTh) 
-* [MP4 animation files (Norwegian, English, Maltese, and Simplified English versions)](https://drive.google.com/uc?export=download&id=1yUL1VxCkqM6zgfdgSxKgNXXnnU-cBq8X)
-
-
 
 ## How can I adapt the animations? 
 
@@ -92,4 +84,14 @@ Please see below for the links to the Shutterstock assets and where these assets
 * [Woman](https://www.shutterstock.com/image-vector/doctor-character-constructor-female-creation-set-700234282) – Education Goal, Animation 1 and 3; Career Goal, Animation 4; Personal Goal, Animation 1
 * [Man](https://www.shutterstock.com/image-vector/doctor-character-constructor-male-creation-set-687385225) – Education Goal, Animation 4; Personal Goal, Animation 3; Social Goal, Animation 2; Social Goal, Animation 4; Career Goal, Animation 2 and 3
 * The avatars (Maria, Frank, Petra).
+
+### Resources
+
+Check out these resources below that will support the localisation and adaptation process:
+
+* [Animation storyboard files](https://drive.google.com/uc?export=download&id=1yUL1VxCkqM6zgfdgSxKgNXXnnU-cBq8X) 
+* [Animation audio files](https://drive.google.com/uc?export=download&id=1LVRx8yqIxd76YHUZA5EfyDJmF1PTntPn)
+* [Animation subtitle files ](https://drive.google.com/uc?export=download&id=1YeCLMYTWu0lvFJgsPA8H44WbHAOocfTh) 
+* [MP4 animation files (Norwegian, English, Maltese, and Simplified English versions)](https://drive.google.com/uc?export=download&id=1yUL1VxCkqM6zgfdgSxKgNXXnnU-cBq8X)
+
 
