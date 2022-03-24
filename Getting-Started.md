@@ -44,6 +44,14 @@ Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.
 
 Run `ng e2e` to execute the end-to-end tests via [Protractor](http://www.protractortest.org/).
 
+## Resources 
+
+For further information please check out the following resources:
+* CITO Project final technical report 
+* Hosting report
+* Learning opportunities database report
+* How to adapt the animation content?
+
 ## Further help
 
 To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI README](https://github.com/angular/angular-cli/blob/master/README.md).
