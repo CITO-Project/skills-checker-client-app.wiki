@@ -29,7 +29,7 @@ Below is an example VTT file for personal-scenario-01. There are 3 different cap
 
 ### Resources
 
-* A[Animation storyboard files](https://drive.google.com/uc?export=download&id=1yUL1VxCkqM6zgfdgSxKgNXXnnU-cBq8X) 
+* [Animation storyboard files](https://drive.google.com/uc?export=download&id=1yUL1VxCkqM6zgfdgSxKgNXXnnU-cBq8X) 
 * [Animation audio files](https://drive.google.com/uc?export=download&id=1LVRx8yqIxd76YHUZA5EfyDJmF1PTntPn)
 * [Animation subtitle files ](https://drive.google.com/uc?export=download&id=1YeCLMYTWu0lvFJgsPA8H44WbHAOocfTh) 
 * [MP4 animation files (Norwegian, English, Maltese, and Simplified English versions)](https://drive.google.com/uc?export=download&id=1yUL1VxCkqM6zgfdgSxKgNXXnnU-cBq8X)
