@@ -84,12 +84,12 @@ There are seven remaining assets that are licensed via Shutterstock. Shutterstoc
 
 
 Please see below for the links to the Shutterstock assets and where these assets are located in the animations:
-* Man in wheelchair – Education Goal, Animation 2
-* Old woman – Social Goal, Animation 3
-* Woman tourist – Career Goal, Animation 1
-* Old man – Social Goal, Animation 1; Personal Goal, Animation 4; Career Goal, Animation 4
-* Boy – Personal Goal, Animation 1
-* Woman – Education Goal, Animation 1 and 3; Career Goal, Animation 4; Personal Goal, Animation 1
-* Man – Education Goal, Animation 4; Personal Goal, Animation 3; Social Goal, Animation 2; Social Goal, Animation 4; Career Goal, Animation 2 and 3
+* [Man in wheelchair](https://www.shutterstock.com/image-vector/teenage-boy-physical-disability-creation-set-1329106658) – Education Goal, Animation 2
+* [Old woman](https://www.shutterstock.com/image-vector/old-lady-character-constructor-trendy-granny-687385303) – Social Goal, Animation 3
+* [Woman tourist](https://www.shutterstock.com/image-vector/african-american-traveler-woman-animation-kit-1170657151) – Career Goal, Animation 1
+* [Old man](https://www.shutterstock.com/image-vector/old-man-character-constructor-creation-set-692364727) – Social Goal, Animation 1; Personal Goal, Animation 4; Career Goal, Animation 4
+* [Boy](https://www.shutterstock.com/image-vector/african-american-boy-constructor-diy-kit-1140251975) – Personal Goal, Animation 1
+* [Woman](https://www.shutterstock.com/image-vector/doctor-character-constructor-female-creation-set-700234282) – Education Goal, Animation 1 and 3; Career Goal, Animation 4; Personal Goal, Animation 1
+* [Man](https://www.shutterstock.com/image-vector/doctor-character-constructor-male-creation-set-687385225) – Education Goal, Animation 4; Personal Goal, Animation 3; Social Goal, Animation 2; Social Goal, Animation 4; Career Goal, Animation 2 and 3
 * The avatars (Maria, Frank, Petra).
 
