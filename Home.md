@@ -9,7 +9,7 @@ The goal of the CITO project was to:
 * develop and introduce a newly enhanced online assessment tool; and
 * identify best practice in the promotion and adoption of the online assessment tool for people with unmet literacy, numeracy and digital skills internationally.
 
-The CITO Project partner group is made up of organisations from Ireland, Malta and Norway. During 2020 and 2021, four prototypes of the CITO Skills Checker were developed and tested across all three countries.
+The CITO Project partner group is made up of organisations from Ireland, Malta and Norway. During 2020 and 2021, four prototypes of the CITO Skills Checker were developed and tested across all three countries. You can find out more about the project and the research findings by visiting our [project website](www.citoproject.eu).
 
 
 ### What is the CITO Skills Checker?
@@ -23,5 +23,7 @@ The Skills Checker aims to:
 * motivate the user to take the next step in achieving their goal.
 
 It uses real-world task-based assessments. Each task encourages the user to picture themselves in a situation and reflect on how well they could deal with the situation in terms of the specific skills needed. Based on the user's self-assessment they are then provided with information on relevant online and local face-to-face learning opportunities.
+
+The CITO Project has created a tool that is scalable in design and open-source so that organisations across Europe can adapt the Skills Checker for their own context. The resources that are available here should help you start this process! 
 
 
