@@ -38,7 +38,7 @@ The following assets were designed and produced by the CITO project to support t
 * CITO web backgrounds
 * CITO toolkit guide
 
-You can download the [print and digital assets here](https://drive.google.com/uc?export=download&id=13IiXi6YoUE9f1afvKi1iWTNDoWGuIlbd) and the[videos here](https://drive.google.com/uc?export=download&id=13IiXi6YoUE9f1afvKi1iWTNDoWGuIlbd). 
+You can download the [print and digital assets here](https://drive.google.com/uc?export=download&id=13IiXi6YoUE9f1afvKi1iWTNDoWGuIlbd) and the [videos here](https://drive.google.com/uc?export=download&id=13IiXi6YoUE9f1afvKi1iWTNDoWGuIlbd). 
 
 ## Training resources 
 
