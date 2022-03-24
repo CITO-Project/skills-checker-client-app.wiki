@@ -41,7 +41,7 @@ The following assets were designed and produced by the CITO project to support t
 Click the links below to download:
 * the [print and digital assets](https://drive.google.com/uc?export=download&id=13IiXi6YoUE9f1afvKi1iWTNDoWGuIlbd);
 * the [videos](https://drive.google.com/uc?export=download&id=13IiXi6YoUE9f1afvKi1iWTNDoWGuIlbd), and
-* the campaign photography.
+* the [campaign photography](https://drive.google.com/uc?export=download&id=1AHCNpVu2bBUlMRnXq6lxYjmgc5hLlhJa ).
 
 ## Training resources 
 
