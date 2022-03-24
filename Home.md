@@ -26,4 +26,8 @@ It uses real-world task-based assessments. Each task encourages the user to pict
 
 The CITO Project has created a tool that is scalable in design and open-source so that organisations across Europe can adapt the Skills Checker for their own context. The resources that are available here should help you start this process! 
 
+### Get in touch! 
+
+If you want more information about the project, please head to our [website](www.citoproject.eu) or get in touch with the project team: **cito@gov.mt**
+
 
