@@ -34,7 +34,7 @@ Below is an example VTT file for personal-scenario-01. There are 3 different cap
 * [Animation subtitle files ](https://drive.google.com/uc?export=download&id=1YeCLMYTWu0lvFJgsPA8H44WbHAOocfTh) 
 * [MP4 animation files (Norwegian, English, Maltese, and Simplified English versions)](https://drive.google.com/uc?export=download&id=1yUL1VxCkqM6zgfdgSxKgNXXnnU-cBq8X)
 
-https://drive.google.com/uc?export=download&id=1yUL1VxCkqM6zgfdgSxKgNXXnnU-cBq8X
+
 
 ## How can I adapt the animations? 
 
@@ -56,25 +56,25 @@ download and will aid the reproduction of the animated content alongside the [st
 
 The following assets are free to download and to use without attribution from Sketch App:
 
-* Backgrounds
-* School bus
-* Icons; cloud, sun
-* Devices/Business
-* Car
-* Fence
-* Phone/keyboard
+* [Backgrounds](https://www.sketchappsources.com/free-source/3983-ira-illustrations-sketch-freebie-resource.html)
+* [School Bus](https://www.sketchappsources.com/free-source/2238-colorful-city-icons-sketch-freebie-resource.html)
+* [Icons; cloud, sun](https://www.sketchappsources.com/free-source/1842-extensive-weather-icons-pack-sketch-freebie-reosource.html)
+* [Devices/Business](https://www.sketchappsources.com/free-source/3428-business-flat-illustrations-sketch-freebie-resource.html)
+* [Car](https://www.sketchappsources.com/free-source/3840-connected-cars-landing-page-sketch-freebie-resource.html)
+* [Fence](https://www.sketchappsources.com/free-source/2140-garden-icons-set-sketch-freebie-resource.html)
+* [Phone/keyboard](https://www.sketchappsources.com/free-source/986-macbook-themed-keyboard-sketch-freebie-resource.html)
 
 ### Freepik
 
 The following assets are available for free from Freepik if you download Freepik resources as a free user and include the attribution line "Designed 
 by Freepik:
 
-* Italy Map – Social Goal, Animation 2
-* Bus – Social Goal, Animation 1
-* Books – Social Goal, Animation 3; Education Goal, Animation 4
-* Spaghetti – Social Goal, Animation 3
-* Plants – Social Goal, Animation 4
-* Thought Bubble – Career Goal, Animation 1 and 2; Education Goal, Animation 2 and 3
+* [Italy Map](https://www.freepik.com/premium-vector/italian-map_2455042.htm) – Social Goal, Animation 2
+* [Bus](https://www.freepik.com/free-vector/transport-traffic-vehicles-design_4875062.htm) – Social Goal, Animation 1
+* [Books](https://www.freepik.com/premium-vector/colored-books-pack_812031.htm) – Social Goal, Animation 3; Education Goal, Animation 4
+* [Spaghetti](https://www.freepik.com/free-vector/food-dish-collection_3671089.htm) – Social Goal, Animation 3
+* [Plants](https://www.freepik.com/free-vector/horticulture-scenes-set_5971302.htm) – Social Goal, Animation 4
+* [Thought Bubble](https://www.freepik.com/free-vector/group-speech-bubbles_5825567.htm) – Career Goal, Animation 1 and 2; Education Goal, Animation 2 and 3
 
 ### Shutterstock 
 
