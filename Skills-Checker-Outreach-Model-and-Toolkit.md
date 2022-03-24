@@ -27,7 +27,18 @@ An outreach strategy was then developed in line with the communications messagin
 
 ## Communications Toolkit 
 
+The following assets were designed and produced by the CITO project to support the promotion, engagement and adoption of the Skills Checker. The final print and design files are available to download for use or adaptation:
 
+* CITO Campaign photography
+* CITO promotional videos 
+* CITO Skills Checker guide - brochure for organisations and staff
+* CITO social media pack
+* CITO print pack: Posters, Flyers
+* CITO PowerPoint template
+* CITO web backgrounds
+* CITO toolkit guide
+
+You can download the [print and digital assets here](https://drive.google.com/uc?export=download&id=13IiXi6YoUE9f1afvKi1iWTNDoWGuIlbd) and the[videos here](https://drive.google.com/uc?export=download&id=13IiXi6YoUE9f1afvKi1iWTNDoWGuIlbd). 
 
 ## Training resources 
 
