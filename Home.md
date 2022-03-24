@@ -1,4 +1,4 @@
-# What is the CITO Project
+# What is the CITO Project?
 
 According to the European Commission, **1 in 5** European adults struggle with reading and understanding text, using maths or digital tools in everyday life. When people have unmet basic skills needs, it can affect their health and wellbeing, their ability to access work and lifelong learning, and their ability to participate fully in family life and society.
 
