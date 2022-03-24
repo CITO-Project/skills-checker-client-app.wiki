@@ -27,6 +27,13 @@ Below is an example VTT file for personal-scenario-01. There are 3 different cap
 
 ![image](https://user-images.githubusercontent.com/99421431/159960312-fb0939a5-24dc-4f9b-bea9-eba6d2282c86.png)
 
+### Resources
+
+* Animation storyboard files 
+* Animation audio files
+* Animation subtitle files 
+* MP4 animation files (Norwegian, English, Maltese, and Simplified English versions)
+
 ## How can I adapt the animations? 
 
 Each of the 17 animations were localised to the 3 countries in which the Skills Checker application will be trialled as part of the CITO project. This resulted in the creation of 51 individual animations. The main concerns when localising the animations included:
@@ -40,7 +47,7 @@ as the Norwegian and Maltese voice overs were provided by the project partners i
 
 ### Animation content 
 
-The MP4 files of the completed animations are available in the three  different languages to [download](https://drive.google.com/file/d/1YWiA2xa9OnD-CwdqXGlB8NUtMBGAmFYf/view?usp=sharing). To aid future localisation  and adaptation please see below for the specific links to the design assets that were used to create the animated content. These assets are free to 
+The MP4 files of the completed animations are available in the three  different languages to [download](https://drive.google.com/uc?export=download&id=1YWiA2xa9OnD-CwdqXGlB8NUtMBGAmFYf ). To aid future localisation  and adaptation please see below for the specific links to the design assets that were used to create the animated content. These assets are free to 
 download and will aid the reproduction of the animated content alongside the [storyboard files](https://drive.google.com/file/d/1yUL1VxCkqM6zgfdgSxKgNXXnnU-cBq8X/view?usp=sharing). 
 
 ### Sketch App
@@ -83,3 +90,4 @@ Please see below for the links to the Shutterstock assets and where these assets
 * Woman – Education Goal, Animation 1 and 3; Career Goal, Animation 4; Personal Goal, Animation 1
 * Man – Education Goal, Animation 4; Personal Goal, Animation 3; Social Goal, Animation 2; Social Goal, Animation 4; Career Goal, Animation 2 and 3
 * The avatars (Maria, Frank, Petra).
+
