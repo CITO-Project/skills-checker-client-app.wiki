@@ -50,7 +50,7 @@ For further information please check out the following resources:
 * CITO Project final technical report 
 * Hosting report
 * Learning opportunities database report
-* How to adapt the animation content?
+* [How to adapt the animation content?](https://github.com/CITO-Project/skills-checker-client-app/wiki/Skills-Checker-Content#how-can-i-adapt-the-animations)
 
 ## Further help
 
