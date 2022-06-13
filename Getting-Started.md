@@ -48,8 +48,6 @@ Run `ng e2e` to execute the end-to-end tests via [Protractor](http://www.protrac
 
 For further information please check out the following resources:
 * [CITO Skills Checker technical documentation](https://github.com/CITO-Project/skills-checker-client-app/blob/e3413385884ac2aa34edb2663121895f30bbed60/CITO%20Skills%20Checker%20Technical%20Documentation.pdf)  
-* Hosting report
-* Learning opportunities database report
 * [How to adapt the animation content?](https://github.com/CITO-Project/skills-checker-client-app/wiki/Skills-Checker-Content#how-can-i-adapt-the-animations)
 
 ## Further help
