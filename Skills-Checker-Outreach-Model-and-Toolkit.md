@@ -57,4 +57,4 @@ The training materials are easy to use, multi-modal and scalable so that they ca
 * [Skills Checker Quick Reference Guide](https://drive.google.com/file/d/1UxaAZx1uIfWGCKKU0UWK31wkSUxPhuMV/view?usp=sharing)
 * [Skills Checker Toolkit Guide](https://drive.google.com/file/d/1j_Go4ncAhdy2xDVL9os20HDnRjptK-mH/view?usp=sharing)  
 * [Skills Checker Guide]( https://drive.google.com/uc?export=download&id=1NAHRRfOxrUjZteycXmcN0WI8d1y3bjd6) 
-* [Skills Checker Instructional Video ](https://drive.google.com/uc?export=download&id=1HPartLlwgW7mGKKeIYPXw23MexSZhenN) 
+* [Skills Checker Instructional Video ](https://drive.google.com/uc?export=download&id=1OPfscY_NM20jVfzMxqgXlr69PQqrEGgs) 
