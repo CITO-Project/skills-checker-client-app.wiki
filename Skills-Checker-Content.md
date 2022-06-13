@@ -83,7 +83,7 @@ Please see below for the links to the Shutterstock assets and where these assets
 * [Boy](https://www.shutterstock.com/image-vector/african-american-boy-constructor-diy-kit-1140251975) – Personal Goal, Animation 1
 * [Woman](https://www.shutterstock.com/image-vector/doctor-character-constructor-female-creation-set-700234282) – Education Goal, Animation 1 and 3; Career Goal, Animation 4; Personal Goal, Animation 1
 * [Man](https://www.shutterstock.com/image-vector/doctor-character-constructor-male-creation-set-687385225) – Education Goal, Animation 4; Personal Goal, Animation 3; Social Goal, Animation 2; Social Goal, Animation 4; Career Goal, Animation 2 and 3
-* The avatars (Maria, Frank, Petra).
+
 
 ### Resources
 
