@@ -4,7 +4,7 @@ This project was generated with [Angular CLI](https://github.com/angular/angular
 
 ## Configuration
 
-All configuration for the Skills Checker Tool can be found in the [environments](./src/environments) folder. There is a separate configuration file for each localised version of the tool (English, Norwegian, Maltese and Maltese-English). This allows features of the tool to be configured for each locale, for example Google Analytics, Read Speaker functionality, etc. Importantly the host for the REST API that provides data to the Skills Checker Tool can also be configured.
+All configuration for the Skills Checker Tool can be found in the [environments](https://github.com/CITO-Project/skills-checker-client-app/tree/master/src/environments) folder. There is a separate configuration file for each localised version of the tool (English, Norwegian, Maltese and Maltese-English). This allows features of the tool to be configured for each locale, for example Google Analytics, Read Speaker functionality, etc. Importantly the host for the REST API that provides data to the Skills Checker Tool can also be configured.
 
 ## Development server
 
